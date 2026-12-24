@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>靜煮 SHIZUKA｜職人歐蕾與慢煮茶室</title>
+    <meta
+      name="description"
+      content="靜煮 SHIZUKA，主打慢火煮茶與細緻鮮奶泡的日系極簡茶室。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/w21224/assets/index-BsCD_DcB.js"></script>
+    <link rel="stylesheet" crossorigin href="/w21224/assets/index-Cr8mylW2.css">
+  </head>
+  <body>
+    <canvas id="bg-canvas" class="bg-canvas" aria-hidden="true"></canvas>
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="靜煮 SHIZUKA 回到頂端">
+          <span class="brand-zh">靜煮</span>
+          <span class="brand-en">SHIZUKA</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="開啟選單"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="main-nav" id="main-nav" aria-label="主導覽">
+          <a href="#story">品牌故事</a>
+          <a href="#signature">招牌飲品</a>
+          <a href="#menu">完整價目表</a>
+          <a href="#game">貓狗賽車</a>
+          <a href="#store">門市資訊</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- 大圖封面 -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow">日系極簡茶室</p>
+            <h1 class="hero-title">
+              靜煮
+              <span class="hero-title-en">SHIZUKA</span>
+            </h1>
+            <p class="hero-subtitle">慢火靜煮，一杯剛好的溫柔。</p>
+            <p class="hero-desc">
+              以小鍋慢煮原葉茶湯，佐以當日現打的細緻鮮奶泡，在忙碌的城市裡留一盞安靜的茶香。
+            </p>
+            <div class="hero-actions">
+              <a href="#store" class="btn btn-primary">查看門市地圖</a>
+              <a href="#menu" class="btn btn-ghost">瀏覽價目表</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="cup-card">
+              <div class="cup-art">
+                <div class="cup-foam"></div>
+                <div class="cup-tea"></div>
+                <div class="cup-rim"></div>
+              </div>
+              <div class="cup-caption">
+                <span>本日推薦</span>
+                <strong>焙茶歐蕾</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 品牌故事 -->
+      <section class="section section-alt" id="story">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Brand Story</p>
+            <h2>品牌故事</h2>
+          </div>
+
+          <div class="story-layout">
+            <div class="story-text">
+              <p>
+                我們相信，一杯好喝的歐蕾不需要急。每一鍋茶湯都以小火慢煮，讓焙茶的木質暖香、玄米的柔和米氣，與台灣紅玉的厚實底韻慢慢釋放。
+              </p>
+              <p>
+                搭配溫潤的牧場鮮乳與現打奶泡，甜度收得恰到好處，喝完嘴裡留下的只有乾淨回甘的茶韻。
+              </p>
+            </div>
+
+            <div class="pillars">
+              <article class="pillar">
+                <span class="pillar-num">01</span>
+                <h3>小鍋慢煮</h3>
+                <p>定時控溫小鍋熬煮，保留原葉茶湯最乾淨的香氣與層次。</p>
+              </article>
+              <article class="pillar">
+                <span class="pillar-num">02</span>
+                <h3>日本與台灣原葉</h3>
+                <p>嚴選靜岡、京都與日月潭產地茶葉，每一杯都喝得出風土。</p>
+              </article>
+              <article class="pillar">
+                <span class="pillar-num">03</span>
+                <h3>當日現打鮮奶泡</h3>
+                <p>細緻綿密的溫潤奶泡，讓茶香與乳香溫柔融合。</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 招牌飲品 -->
+      <section class="section" id="signature">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Signature</p>
+            <h2>招牌飲品</h2>
+            <p class="section-desc">四款最受歡迎的職人歐蕾，溫柔陪你度過每一天。</p>
+          </div>
+
+          <div class="signature-grid" id="signature-grid">
+            <!-- 由 main.js 動態渲染 -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 完整價目表（可切換分類） -->
+      <section class="section section-alt" id="menu">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Menu</p>
+            <h2>完整價目表</h2>
+            <p class="section-desc">點選下方分類標籤，查看各系列飲品與價格。</p>
+          </div>
+
+          <div class="tabs" role="tablist" aria-label="飲品分類">
+            <button
+              class="tab-btn is-active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              data-category="aulait"
+            >
+              職人歐蕾
+            </button>
+            <button
+              class="tab-btn"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-category="pure"
+            >
+              純茶
+            </button>
+            <button
+              class="tab-btn"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-category="seasonal"
+            >
+              季節限定
+            </button>
+          </div>
+
+          <div class="menu-list" id="menu-list" role="tabpanel">
+            <!-- 由 main.js 動態渲染 -->
+          </div>
+          <p class="menu-note">※ 所有價格與品項為虛構示範資料，中杯（M）／大杯（L）。</p>
+        </div>
+      </section>
+
+      <!-- 小遊戲：華醫貓狗賽車 3D -->
+      <section class="section" id="game">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Mini Game</p>
+            <h2>華醫貓狗賽車（3D 版）</h2>
+            <p class="section-desc">
+              20 秒內拿到 <strong>100 分</strong> 就送折扣碼！吃茶杯 +10 分、撞障礙物 -10 分。電腦用 ←／→ 或 A／D，手機點下方左右按鈕。
+            </p>
+          </div>
+
+          <div class="game-card" id="racing-game">
+            <div class="game-hud">
+              <div class="hud-item">
+                <span>剩餘時間</span>
+                <strong id="game-time">20.0 s</strong>
+              </div>
+              <div class="hud-item">
+                <span>分數／目標</span>
+                <strong id="game-score">0 / 100</strong>
+              </div>
+            </div>
+
+            <div class="game-stage">
+              <div id="game-canvas-wrap" class="game-canvas-wrap"></div>
+
+              <div class="game-overlay" id="game-overlay">
+                <p>20 秒挑戰 100 分，準備好就出發！</p>
+                <button type="button" class="btn btn-primary" id="game-start-btn">
+                  開始比賽
+                </button>
+              </div>
+
+              <div class="game-reward is-hidden" id="game-reward">
+                <p class="reward-badge" id="reward-badge">挑戰成功！</p>
+                <h3 id="reward-title">恭喜獲得現折 10 元折扣碼</h3>
+                <p class="reward-detail" id="reward-detail"></p>
+                <div class="coupon-section is-hidden" id="coupon-section">
+                  <div class="coupon-box">
+                    <span class="coupon-code">SHIZUKA10</span>
+                    <button type="button" class="btn btn-primary" id="copy-coupon-btn">
+                      一鍵複製
+                    </button>
+                  </div>
+                  <p class="copy-status" id="copy-status"></p>
+                </div>
+                <button type="button" class="btn btn-ghost" id="game-restart-btn">
+                  再玩一次
+                </button>
+              </div>
+            </div>
+
+            <div class="game-controls">
+              <button type="button" class="ctrl-btn" id="game-left-btn" aria-label="向左移動">
+                ← 向左
+              </button>
+              <button type="button" class="ctrl-btn" id="game-right-btn" aria-label="向右移動">
+                向右 →
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 門市資訊 -->
+      <section class="section" id="store">
+        <div class="container">
+          <div class="store-card">
+            <div class="store-info">
+              <p class="eyebrow">Store Info</p>
+              <h2>門市資訊</h2>
+              <p class="store-lead">歡迎散步經過時進來坐坐，帶一杯溫柔的茶走。</p>
+
+              <dl class="info-list">
+                <div>
+                  <dt>地址</dt>
+                  <dd>台北市大安區溫州街 12 巷 8 號 1 樓</dd>
+                </div>
+                <div>
+                  <dt>營業時間</dt>
+                  <dd>每日 11:00 – 21:00</dd>
+                </div>
+                <div>
+                  <dt>聯絡電話</dt>
+                  <dd>02-2345-6789</dd>
+                </div>
+              </dl>
+
+              <a
+                href="https://maps.google.com/?q=台北市大安區溫州街"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                查看門市地圖
+              </a>
+            </div>
+
+            <div class="store-map-placeholder" aria-hidden="true">
+              <div class="map-grid"></div>
+              <div class="map-pin">
+                <span class="pin-dot"></span>
+                <span class="pin-label">靜煮 SHIZUKA</span>
+              </div>
+              <p class="map-caption">溫州街 12 巷・示範地圖</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="brand">
+          <span class="brand-zh">靜煮</span>
+          <span class="brand-en">SHIZUKA</span>
+        </div>
+        <p class="footer-copy">© 2026 靜煮 SHIZUKA（形象網站示範・所有資訊皆為虛構）</p>
+      </div>
+    </footer>
+
+  </body>
+</html>
